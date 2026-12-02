@@ -1,0 +1,9 @@
+gradio
+faster-whisper
+ctranslate2
+deep-translator
+edge-tts
+pydub
+yt-dlp
+imageio-ffmpeg
+hf_transfer

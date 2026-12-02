@@ -27,17 +27,21 @@ A local, language- and topic-agnostic Python web application that transcribes fo
 
 ## Installation & Quick Start
 1. Clone the repository:
-   ```bash
-  git clone https://github.com/prl2006/Cross-Lingual-Automatic-Video-Dubbing.git
-   ```
+```bash
+git clone [https://github.com/prl2006/Cross-Lingual-Automatic-Video-Dubbing.git](https://github.com/prl2006/Cross-Lingual-Automatic-Video-Dubbing.git)
+cd Cross-Lingual-Automatic-Video-Dubbing
+```
+
 2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+```bash
+pip install -r requirements.txt
+```
+
 3. Run the application:
-   ```bash
-   python app.py
-   ```
+```bash
+python app.py
+```
+
 4. Open `http://127.0.0.1:7860` in your browser.
 
 ## Future Enhancements

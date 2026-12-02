@@ -28,7 +28,7 @@ A local, language- and topic-agnostic Python web application that transcribes fo
 ## Installation & Quick Start
 1. Clone the repository:
 ```bash
-git clone [https://github.com/prl2006/Cross-Lingual-Automatic-Video-Dubbing.git](https://github.com/prl2006/Cross-Lingual-Automatic-Video-Dubbing.git)
+git clone https://github.com/prl2006/Cross-Lingual-Automatic-Video-Dubbing.git
 cd Cross-Lingual-Automatic-Video-Dubbing
 ```
 
